@@ -16,7 +16,7 @@
    "records": 9,
    "fields": 39,
    "bytes": 7591,
-   "sha1": "a5782938444f"
+   "sha1": "249e6b170be0"
   },
   {
    "name": "VALUASI",
@@ -26,7 +26,7 @@
    "records": 9,
    "fields": 23,
    "bytes": 2930,
-   "sha1": "ff42ff8fe763"
+   "sha1": "7e8b9cd2086a"
   },
   {
    "name": "TEKNIKAL",
@@ -96,9 +96,9 @@
    "records": 11,
    "fields": 2,
    "bytes": 1165,
-   "sha1": "d7ec74989dfc"
+   "sha1": "42d68f4ff4f5"
   }
  ],
- "priceUpdated": "2026-12-12T10:23:36+07:00",
+ "priceUpdated": "2026-12-15T14:41:16+07:00",
  "priceSource": "Yahoo Finance (delayed)"
 }
